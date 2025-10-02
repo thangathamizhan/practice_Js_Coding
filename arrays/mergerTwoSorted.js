@@ -61,3 +61,4 @@
 // const array2 = [2, 4, 6]
 
 // console.log(mergerArray(array1, array2));
+
